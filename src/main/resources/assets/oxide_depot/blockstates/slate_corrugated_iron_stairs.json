@@ -1,0 +1,206 @@
+{
+    "variants": {
+        "facing=east,half=bottom,shape=inner_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lne",
+            "uvlock": true,
+            "y": 270
+        },
+        "facing=east,half=bottom,shape=inner_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lse"
+        },
+        "facing=east,half=bottom,shape=outer_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lsw",
+            "uvlock": true,
+            "y": 270
+        },
+        "facing=east,half=bottom,shape=outer_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lnw"
+        },
+        "facing=east,half=bottom,shape=straight": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_straight"
+        },
+        "facing=east,half=top,shape=inner_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lse",
+            "uvlock": true,
+            "x": 180
+        },
+        "facing=east,half=top,shape=inner_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lne",
+            "uvlock": true,
+            "x": 180,
+            "y": 90
+        },
+        "facing=east,half=top,shape=outer_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lnw",
+            "uvlock": true,
+            "x": 180
+        },
+        "facing=east,half=top,shape=outer_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lsw",
+            "uvlock": true,
+            "x": 180,
+            "y": 90
+        },
+        "facing=east,half=top,shape=straight": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_straight",
+            "uvlock": true,
+            "x": 180
+        },
+        "facing=north,half=bottom,shape=inner_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lnw",
+            "uvlock": true,
+            "y": 180
+        },
+        "facing=north,half=bottom,shape=inner_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lne",
+            "uvlock": true,
+            "y": 270
+        },
+        "facing=north,half=bottom,shape=outer_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lse",
+            "uvlock": true,
+            "y": 180
+        },
+        "facing=north,half=bottom,shape=outer_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lsw",
+            "uvlock": true,
+            "y": 270
+        },
+        "facing=north,half=bottom,shape=straight": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_straight",
+            "y": 270
+        },
+        "facing=north,half=top,shape=inner_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lsw",
+            "uvlock": true,
+            "x": 180,
+            "y": 270
+        },
+        "facing=north,half=top,shape=inner_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lse",
+            "uvlock": true,
+            "x": 180
+        },
+        "facing=north,half=top,shape=outer_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lne",
+            "uvlock": true,
+            "x": 180,
+            "y": 270
+        },
+        "facing=north,half=top,shape=outer_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lnw",
+            "uvlock": true,
+            "x": 180
+        },
+        "facing=north,half=top,shape=straight": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_straight",
+            "uvlock": true,
+            "x": 180,
+            "y": 270
+        },
+        "facing=south,half=bottom,shape=inner_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lse"
+        },
+        "facing=south,half=bottom,shape=inner_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lsw",
+            "uvlock": true,
+            "y": 90
+        },
+        "facing=south,half=bottom,shape=outer_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lnw"
+        },
+        "facing=south,half=bottom,shape=outer_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lne",
+            "uvlock": true,
+            "y": 90
+        },
+        "facing=south,half=bottom,shape=straight": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_straight",
+            "y": 90
+        },
+        "facing=south,half=top,shape=inner_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lne",
+            "uvlock": true,
+            "x": 180,
+            "y": 90
+        },
+        "facing=south,half=top,shape=inner_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lnw",
+            "uvlock": true,
+            "x": 180,
+            "y": 180
+        },
+        "facing=south,half=top,shape=outer_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lsw",
+            "uvlock": true,
+            "x": 180,
+            "y": 90
+        },
+        "facing=south,half=top,shape=outer_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lse",
+            "uvlock": true,
+            "x": 180,
+            "y": 180
+        },
+        "facing=south,half=top,shape=straight": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_straight",
+            "uvlock": true,
+            "x": 180,
+            "y": 90
+        },
+        "facing=west,half=bottom,shape=inner_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lsw",
+            "uvlock": true,
+            "y": 90
+        },
+        "facing=west,half=bottom,shape=inner_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lnw",
+            "uvlock": true,
+            "y": 180
+        },
+        "facing=west,half=bottom,shape=outer_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lne",
+            "uvlock": true,
+            "y": 90
+        },
+        "facing=west,half=bottom,shape=outer_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lse",
+            "uvlock": true,
+            "y": 180
+        },
+        "facing=west,half=bottom,shape=straight": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_straight",
+            "y": 180
+        },
+        "facing=west,half=top,shape=inner_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lnw",
+            "uvlock": true,
+            "x": 180,
+            "y": 180
+        },
+        "facing=west,half=top,shape=inner_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_inner_lsw",
+            "uvlock": true,
+            "x": 180,
+            "y": 270
+        },
+        "facing=west,half=top,shape=outer_left": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lse",
+            "uvlock": true,
+            "x": 180,
+            "y": 180
+        },
+        "facing=west,half=top,shape=outer_right": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_outer_lne",
+            "uvlock": true,
+            "x": 180,
+            "y": 270
+        },
+        "facing=west,half=top,shape=straight": {
+            "model": "oxide_depot:block/slate_corrugated_iron_stairs_straight",
+            "uvlock": true,
+            "x": 180,
+            "y": 180
+        }
+    }
+}

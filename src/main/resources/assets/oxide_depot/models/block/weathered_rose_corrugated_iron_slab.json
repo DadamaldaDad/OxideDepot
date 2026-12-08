@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:block/slab",
+    "textures": {
+        "bottom": "oxide_depot:block/weathered_rose_corrugated_iron",
+        "side": "oxide_depot:block/weathered_rose_corrugated_iron",
+        "top": "oxide_depot:block/weathered_rose_corrugated_iron"
+    }
+}

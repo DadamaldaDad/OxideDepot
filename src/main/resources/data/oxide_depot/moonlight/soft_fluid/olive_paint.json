@@ -1,0 +1,8 @@
+{
+    "from_mod": "oxide_depot",
+    "color": "#8c8f2a",
+    "still_texture": "moonlight:block/soft_fluids/honey_liquid",
+    "flowing_texture": "moonlight:block/soft_fluids/potion_flow",
+    "translation_key": "fluid.oxide_depot.olive_paint",
+    "use_texture_from": "minecraft:honey_block"
+}

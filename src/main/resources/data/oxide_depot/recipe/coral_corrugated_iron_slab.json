@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "corrugated_slabs",
+    "category": "building",
+    "key": {
+        "#": {
+            "item": "oxide_depot:coral_corrugated_iron"
+        }
+    },
+    "pattern": [
+        "###"
+    ],
+    "result": {
+        "count": 6,
+        "id": "oxide_depot:coral_corrugated_iron_slab"
+    }
+}

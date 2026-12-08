@@ -1,0 +1,8 @@
+{
+    "from_mod": "oxide_depot",
+    "color": "#38ce7d",
+    "still_texture": "moonlight:block/soft_fluids/honey_liquid",
+    "flowing_texture": "moonlight:block/soft_fluids/potion_flow",
+    "translation_key": "fluid.oxide_depot.mint_paint",
+    "use_texture_from": "minecraft:honey_block"
+}

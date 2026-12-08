@@ -1,0 +1,9 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oxide_depot:weathered_teal_corrugated_iron"
+    },
+    "result": {
+        "id": "oxide_depot:weathered_teal_corrugated_iron_stairs"
+    }
+}

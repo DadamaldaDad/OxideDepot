@@ -1,0 +1,7 @@
+{
+    "parent": "oxide:block/paint/paint",
+    "render_type": "minecraft:cutout",
+    "textures": {
+        "paint": "oxide_depot:block/amber_paint_0"
+    }
+}

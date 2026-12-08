@@ -1,0 +1,21 @@
+{
+    "replace": false,
+    "values": [
+        "oxide_depot:weathered_tan_corrugated_iron",
+        "oxide_depot:weathered_ginger_corrugated_iron",
+        "oxide_depot:weathered_forest_corrugated_iron",
+        "oxide_depot:weathered_verdant_corrugated_iron",
+        "oxide_depot:weathered_aqua_corrugated_iron",
+        "oxide_depot:weathered_mint_corrugated_iron",
+        "oxide_depot:weathered_teal_corrugated_iron",
+        "oxide_depot:weathered_amber_corrugated_iron",
+        "oxide_depot:weathered_olive_corrugated_iron",
+        "oxide_depot:weathered_slate_corrugated_iron",
+        "oxide_depot:weathered_navy_corrugated_iron",
+        "oxide_depot:weathered_indigo_corrugated_iron",
+        "oxide_depot:weathered_coral_corrugated_iron",
+        "oxide_depot:weathered_rose_corrugated_iron",
+        "oxide_depot:weathered_maroon_corrugated_iron",
+        "oxide_depot:weathered_beige_corrugated_iron"
+    ]
+}

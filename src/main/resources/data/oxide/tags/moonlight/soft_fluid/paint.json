@@ -1,0 +1,21 @@
+{
+    "replace": false,
+    "values": [
+        "oxide_depot:tan_paint",
+        "oxide_depot:ginger_paint",
+        "oxide_depot:forest_paint",
+        "oxide_depot:verdant_paint",
+        "oxide_depot:aqua_paint",
+        "oxide_depot:mint_paint",
+        "oxide_depot:teal_paint",
+        "oxide_depot:amber_paint",
+        "oxide_depot:olive_paint",
+        "oxide_depot:slate_paint",
+        "oxide_depot:navy_paint",
+        "oxide_depot:indigo_paint",
+        "oxide_depot:coral_paint",
+        "oxide_depot:rose_paint",
+        "oxide_depot:maroon_paint",
+        "oxide_depot:beige_paint"
+    ]
+}

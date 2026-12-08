@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.dadamalda.oxide_depot.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "RustableMixin",
+    "SprayParticleEntityMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

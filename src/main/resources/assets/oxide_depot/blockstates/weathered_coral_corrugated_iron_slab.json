@@ -1,0 +1,49 @@
+{
+    "variants": {
+        "type=bottom,facing=north": {
+            "model": "oxide_depot:block/weathered_coral_corrugated_iron_slab"
+        },
+        "type=double,facing=north": {
+            "model": "oxide_depot:block/weathered_coral_corrugated_iron"
+        },
+        "type=top,facing=north": {
+            "model": "oxide_depot:block/weathered_coral_corrugated_iron_slab_top"
+        },
+        "type=bottom,facing=south": {
+            "model": "oxide_depot:block/weathered_coral_corrugated_iron_slab",
+            "y": 180
+        },
+        "type=double,facing=south": {
+            "model": "oxide_depot:block/weathered_coral_corrugated_iron",
+            "y": 180
+        },
+        "type=top,facing=south": {
+            "model": "oxide_depot:block/weathered_coral_corrugated_iron_slab_top",
+            "y": 180
+        },
+        "type=bottom,facing=east": {
+            "model": "oxide_depot:block/weathered_coral_corrugated_iron_slab",
+            "y": 90
+        },
+        "type=double,facing=east": {
+            "model": "oxide_depot:block/weathered_coral_corrugated_iron",
+            "y": 90
+        },
+        "type=top,facing=east": {
+            "model": "oxide_depot:block/weathered_coral_corrugated_iron_slab_top",
+            "y": 90
+        },
+        "type=bottom,facing=west": {
+            "model": "oxide_depot:block/weathered_coral_corrugated_iron_slab",
+            "y": 270
+        },
+        "type=double,facing=west": {
+            "model": "oxide_depot:block/weathered_coral_corrugated_iron",
+            "y": 270
+        },
+        "type=top,facing=west": {
+            "model": "oxide_depot:block/weathered_coral_corrugated_iron_slab_top",
+            "y": 270
+        }
+    }
+}

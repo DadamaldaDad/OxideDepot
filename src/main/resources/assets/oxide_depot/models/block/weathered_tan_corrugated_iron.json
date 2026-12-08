@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:block/cube_all",
+    "textures": {
+        "all": "oxide_depot:block/weathered_tan_corrugated_iron"
+    }
+}

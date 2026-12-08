@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:block/cube_all",
+    "textures": {
+        "all": "oxide_depot:block/verdant_corrugated_iron"
+    }
+}
