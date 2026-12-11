@@ -1,16 +1,9 @@
 package net.dadamalda.oxide_depot;
 
-import com.ninni.dye_depot.registry.DDDyes;
-import com.ordana.oxide.reg.ModBlocks;
-import net.minecraft.world.item.*;
-import net.minecraft.world.level.block.Block;
-import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
-
-import java.util.function.Supplier;
+import net.neoforged.fml.config.ModConfig;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
 @Mod(Oxide_depot.MODID)
@@ -23,5 +16,7 @@ public class Oxide_depot {
     public Oxide_depot(IEventBus modEventBus, ModContainer modContainer) {
         ODBlocks.register(modEventBus);
         ODItems.register(modEventBus);
+
+        modContainer.registerConfig(ModConfig.Type.SERVER, ODConfig.SPEC);
     }
 }

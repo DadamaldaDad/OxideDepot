@@ -1,11 +1,15 @@
 package net.dadamalda.oxide_depot.mixin;
 
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
+import com.ninni.dye_depot.block.DyeBasketBlock;
 import com.ninni.dye_depot.registry.DDDyes;
 import com.ordana.oxide.blocks.PaintBlock;
 import com.ordana.oxide.entities.SprayParticleEntity;
 import com.ordana.oxide.reg.ModBlocks;
 import net.dadamalda.oxide_depot.ODBlocks;
+import net.dadamalda.oxide_depot.ODConfig;
 import net.mehvahdjukaar.moonlight.api.fluids.SoftFluid;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.item.DyeColor;
@@ -65,5 +69,14 @@ public class SprayParticleEntityMixin {
         }
         if(block == null) return original;
         return block.get();
+    }
+
+    @WrapOperation(method = "placePaint", at = @At(value = "INVOKE", target = "Lnet/mehvahdjukaar/moonlight/api/set/BlocksColorAPI;changeColor(Lnet/minecraft/world/level/block/Block;Lnet/minecraft/world/item/DyeColor;)Lnet/minecraft/world/level/block/Block;"))
+    private Block disableDyeBasketPainting(Block old, DyeColor newColor, Operation<Block> original) {
+        if(
+                ODConfig.disable_dye_basket_painting &&
+                old instanceof DyeBasketBlock
+        ) return null;
+        return original.call(old, newColor);
     }
 }
